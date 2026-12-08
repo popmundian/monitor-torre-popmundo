@@ -1,6 +1,6 @@
 {
-  "active": true,
+  "active": false,
   "started_at": "2026-12-08T10:05:18.754133-03:00",
-  "last_ended_at": "2026-12-07T09:15:15.784503-03:00",
-  "last_duration_min": 250
+  "last_ended_at": "2026-12-08T14:45:40.142005-03:00",
+  "last_duration_min": 280
 }
